@@ -28,7 +28,7 @@ Start with the exam code on your study plan. Match your videos and practice ques
 
 **[Cisco Networking Basics](https://www.netacad.com/courses/networking-basics)** is a free starting point for IP addresses, switches and routers. Use the [official CCNA page](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html) to check which exam topics apply to your test date.
 
-**[Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)** lets you simulate a network. Try my [small office lab](https://github.com/ksmith72-umd/small-office-network-configuration). Record the address, mask and gateway on each PC. Repeat after switching to DHCP and compare the ping results.
+**[Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)** lets you simulate a network. Try my [small office lab](https://github.com/keithsmith-sec/small-office-network-configuration). Record the address, mask and gateway on each PC. Repeat after switching to DHCP and compare the ping results.
 
 **[Wireshark User’s Guide](https://www.wireshark.org/docs/wsug_html_chunked/)** explains packet analysis. Open a practice capture, apply the display filter `dns` and match a query to its response. Record the name requested and the answer you saw.
 
