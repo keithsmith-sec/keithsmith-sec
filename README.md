@@ -18,7 +18,7 @@
   <a href="https://www.instagram.com/keithsmith.sec/">
     <img src="https://img.shields.io/badge/Instagram-292929?style=for-the-badge&logo=instagram&logoColor=C6FF00" alt="Instagram">
   </a>
-  <a href="https://github.com/ksmith72-umd?tab=repositories">
+  <a href="https://github.com/keithsmith-sec?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-111111?style=for-the-badge&logo=github&logoColor=C6FF00" alt="Repositories">
   </a>
 </p>
