@@ -143,9 +143,9 @@ University of Maryland.
 
 ## GitHub Activity
 
-![Network Lab](https://img.shields.io/github/last-commit/ksmith72-umd/small-office-network-configuration?label=Network%20Lab&color=111111&labelColor=292929)
-![Database](https://img.shields.io/github/last-commit/ksmith72-umd/electric-vehicle-population-database?label=SQL%20Project&color=111111&labelColor=292929)
-![Python](https://img.shields.io/github/last-commit/ksmith72-umd/treasure-finder-game?label=Python%20Project&color=111111&labelColor=292929)
+![Network Lab](https://img.shields.io/github/last-commit/keithsmith-sec/small-office-network-configuration?label=Network%20Lab&color=111111&labelColor=292929)
+![Database](https://img.shields.io/github/last-commit/keithsmith-sec/electric-vehicle-population-database?label=SQL%20Project&color=111111&labelColor=292929)
+![Python](https://img.shields.io/github/last-commit/keithsmith-sec/treasure-finder-game?label=Python%20Project&color=111111&labelColor=292929)
 
 ---
 
