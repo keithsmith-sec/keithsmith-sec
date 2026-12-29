@@ -83,7 +83,7 @@ home labs, certification journey, and academic work.
 
 ## Featured Projects
 
-### [Small Office Network Configuration](https://github.com/ksmith72-umd/small-office-network-configuration)
+### [Small Office Network Configuration](https://github.com/keithsmith-sec/small-office-network-configuration)
 
 Designed and configured a simulated office network using
 Cisco Packet Tracer.
@@ -96,7 +96,7 @@ Cisco Packet Tracer.
 
 **Tools:** Cisco Packet Tracer, Cisco IOS, IPv4, ICMP
 
-### [Electric Vehicle Population Database](https://github.com/ksmith72-umd/electric-vehicle-population-database)
+### [Electric Vehicle Population Database](https://github.com/keithsnith-sec/electric-vehicle-population-database)
 
 Developed a relational database using Washington State
 electric vehicle population data.
@@ -107,7 +107,7 @@ electric vehicle population data.
 
 **Skills:** SQL, Relational Databases, Data Analysis
 
-### [Treasure Finder Game](https://github.com/ksmith72-umd/treasure-finder-game)
+### [Treasure Finder Game](https://github.com/keithsmith-sec/treasure-finder-game)
 
 A multiplayer Python game developed for INST326 at the
 University of Maryland.
@@ -125,7 +125,7 @@ University of Maryland.
 | CompTIA Security+ | ⚪ Planned |
 | Cisco CCNA | ⚪ Planned |
 
-[Certification Roadmap](https://github.com/keithsmith-sec/keithsmith-sec/blob/main/certification-roadmap.md) • [Cybersecurity Study Resources](https://github.com/ksmith72-umd/ksmith72-umd/blob/main/study-resources.md)
+[Certification Roadmap](https://github.com/keithsmith-sec/keithsmith-sec/blob/main/certification-roadmap.md) • [Cybersecurity Study Resources](https://github.com/keithsmith-sec/keithsmith-sec/blob/main/study-resources.md)
 
 ---
 
@@ -157,7 +157,7 @@ professionals.
 
 - [LinkedIn](https://www.linkedin.com/in/keith-smith-a97a07384/)
 - [Instagram](https://www.instagram.com/keithsmith.sec/)
-- [GitHub](https://github.com/ksmith72-umd)
+- [GitHub](https://github.com/keithsmith-sec)
 
 <p align="center">
   <strong>Keith Smith | Defensive Cybersecurity</strong>
