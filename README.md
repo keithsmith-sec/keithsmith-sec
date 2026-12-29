@@ -96,7 +96,7 @@ Cisco Packet Tracer.
 
 **Tools:** Cisco Packet Tracer, Cisco IOS, IPv4, ICMP
 
-### [Electric Vehicle Population Database](https://github.com/keithsnith-sec/electric-vehicle-population-database)
+### [Electric Vehicle Population Database](https://github.com/keithsmith-sec/electric-vehicle-population-database)
 
 Developed a relational database using Washington State
 electric vehicle population data.
