@@ -8,7 +8,7 @@ I’m studying for **CompTIA A+ Core 2**. My next goal is **Network+**. I want t
 
 ## What I’ve built
 
-In my [small office network lab](https://github.com/ksmith72-umd/small-office-network-configuration), I connected three PCs, a switch and a router in Cisco Packet Tracer. One PC sent four pings to each of the other two PCs and the router. **All 12 came back.**
+In my [small office network lab](https://github.com/keithsmith-sec/small-office-network-configuration), I connected three PCs, a switch and a router in Cisco Packet Tracer. One PC sent four pings to each of the other two PCs and the router. **All 12 came back.**
 
 That gives me a baseline for local connectivity. My next test is to let DHCP assign the addresses, then repeat the same checks.
 
