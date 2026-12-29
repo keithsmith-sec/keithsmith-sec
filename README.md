@@ -125,7 +125,7 @@ University of Maryland.
 | CompTIA Security+ | ⚪ Planned |
 | Cisco CCNA | ⚪ Planned |
 
-[Certification Roadmap](https://github.com/ksmith72-umd/ksmith72-umd/blob/main/certification-roadmap.md) • [Cybersecurity Study Resources](https://github.com/ksmith72-umd/ksmith72-umd/blob/main/study-resources.md)
+[Certification Roadmap](https://github.com/ksmith72-umd/keithsmith-sec/blob/main/certification-roadmap.md) • [Cybersecurity Study Resources](https://github.com/ksmith72-umd/ksmith72-umd/blob/main/study-resources.md)
 
 ---
 
