@@ -2,7 +2,7 @@
 
 # Certification Roadmap
 
-[Cybersecurity Study Resources](./study-resources.md) · [Instagram](https://www.instagram.com/keithsmith.sec/) · [GitHub](https://github.com/ksmith72-umd)
+[![Cybersecurity Study Resources](https://img.shields.io/badge/Cybersecurity%20Study%20Resources-111111?style=flat-square)](./study-resources.md) · [![Instagram](https://img.shields.io/badge/Instagram-292929?style=flat-square&logo=instagram&logoColor=C6FF00)](https://www.instagram.com/keithsmith.sec/) · [![GitHub](https://img.shields.io/badge/GitHub-292929?style=flat-square&logo=github&logoColor=C6FF00)](https://github.com/ksmith72-umd)
 
 I’m studying for **CompTIA A+ Core 2**. My next goal is **Network+**. I want to work in a security operations center (SOC), so I’m pairing each certification with a lab that shows how I investigate a problem.
 

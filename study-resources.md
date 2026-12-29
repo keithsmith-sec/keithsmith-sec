@@ -2,7 +2,7 @@
 
 # Cybersecurity Study Resources
 
-[Certification Roadmap](./certification-roadmap.md) · [Instagram](https://www.instagram.com/keithsmith.sec/) · [GitHub](https://github.com/ksmith72-umd)
+[![Certification Roadmap](https://img.shields.io/badge/Certification%20Roadmap-111111?style=flat-square)](./certification-roadmap.md) · [![Instagram](https://img.shields.io/badge/Instagram-292929?style=flat-square&logo=instagram&logoColor=C6FF00)](https://www.instagram.com/keithsmith.sec/) · [![GitHub](https://img.shields.io/badge/GitHub-292929?style=flat-square&logo=github&logoColor=C6FF00)](https://github.com/ksmith72-umd)
 
 **If you have 20 minutes, start here.** Compare a failed Windows sign-in with a successful one using Microsoft’s two examples. You can do this exercise without installing anything.
 
